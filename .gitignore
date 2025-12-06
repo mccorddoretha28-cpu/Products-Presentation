@@ -1,0 +1,117 @@
+\documentclass[11pt, a4paper]{article}
+\usepackage{geometry}
+\geometry{a4paper, top=2.5cm, bottom=2.5cm, left=2cm, right=2cm}
+\usepackage{fontspec}
+
+% --- UNIVERSAL PREAMBLE BLOCK ---
+% Setting English as the main language
+\usepackage[english, bidi=basic, provide=*]{babel}
+
+\babelprovide[import, onchar=ids fonts]{english}
+
+% Set default/Latin font to Sans Serif in the main (rm) slot
+\babelfont{rm}{Noto Sans}
+% --- END UNIVERSAL PREAMBLE BLOCK ---
+
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{fancyhdr}
+\usepackage{color}
+\usepackage{tcolorbox}
+\usepackage{framed}
+\usepackage{tabularx}
+\usepackage{enumitem}
+
+% Define a color for the brochure
+\definecolor{AIMBlue}{RGB}{0, 102, 204}
+
+% Set up header and footer
+\pagestyle{fancy}
+\fancyhead{}
+\fancyfoot{}
+\fancyhead[L]{\bfseries \color{AIMBlue} AIM Global Product Brochure}
+\fancyhead[R]{\bfseries \color{AIMBlue} Wellness and Lifestyle Essentials}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+% Define the image placeholder box style
+\newenvironment{productimage}
+{
+    \begin{figure}[htbp]
+      \centering
+      \tcolorbox[colback=gray!10, colframe=AIMBlue, sharp corners, boxsep=5pt, boxrule=1pt, width=0.3\textwidth]
+      {
+        \vspace{1.5cm}
+        \centering
+        \textbf{Product Image Placeholder} \\
+        \small\textit{(Insert actual image here)}
+        \vspace{1.5cm}
+      }
+      \caption{Visual representation of the product.}
+      \label{fig:placeholder}
+    \end{figure}
+}
+{}
+
+% Define a custom command for product titles
+\newcommand{\producttitle}[1]{
+    \subsection*{#1}
+    \vspace{-0.5cm}
+}
+
+% Start Document
+\begin{document}
+
+\begin{center}
+    \huge \textbf{\color{AIMBlue} Alliance in Motion Global} \\
+    \Large Comprehensive Product Guide
+    \hrule height 1pt
+\end{center}
+
+\vspace{0.5cm}
+
+This document provides a detailed, easy-to-understand explanation of the core health and wellness products offered by Alliance in Motion Global (AIM Global). The products are generally manufactured in partnership with Nature's Way and Weider, focusing on powerful natural ingredients.
+
+\section{Flagship Nutritional Supplements}
+
+These are the most potent and comprehensive food supplements offered by the company, aimed at general wellness, anti-aging, and boosting the immune system.
+
+% --- Product 1: C24/7 ---
+\producttitle{C24/7 Natura-Ceuticals}
+\begin{minipage}[t]{0.65\textwidth}
+    \textbf{What it is:} C24/7 is marketed as one of the most nutritionally dense food supplements available today. It is a comprehensive blend designed to offer 24-hour protection and cellular support.
+
+    \textbf{Core Ingredients:} This single capsule is claimed to contain over 22,000 phytonutrients, including:
+    \begin{itemize}[noitemsep]
+        \item 29 Vitamins, Minerals, and Trace Minerals.
+        \item 18 Amino Acids (building blocks of protein).
+        \item 14 Super Green Foods and Spirulina Blend.
+        \item 12 Whole Fruit and 12 Whole Vegetable Juice Blends.
+        \item 12 Mushrooms, 12 Digestive Enzymes, and 12 Herbs.
+        \item Longevity and Anti-Aging components (Mega-Resveratrol Blend).
+    \end{itemize}
+
+    \textbf{Key Benefits (Claimed):}
+    \begin{itemize}[noitemsep]
+        \item Enhances the immune system.
+        \item Provides complete cellular protection and detoxification.
+        \item Supports healthy blood circulation.
+        \item Promotes cellular longevity and anti-aging effects.
+    \end{itemize}
+\end{minipage}%
+\begin{minipage}[t]{0.3\textwidth}
+    \begin{productimage}
+    \end{productimage}
+\end{minipage}
+
+\vspace{0.5cm}
+\hrule
+\vspace{0.5cm}
+
+% --- Product 2: Complete Phyto-Energizer ---
+\producttitle{Complete Phyto-Energizer}
+\begin{minipage}[t]{0.65\textwidth}
+    \textbf{What it is:} This is a foundational supplement that contains many of the same essential ingredients as C24/7, but without the anti-aging and longevity components (RestorLyf components).
+
+    \textbf{Target User:} This variant is generally recommended for children, pregnant women, or people who may prefer a pro
